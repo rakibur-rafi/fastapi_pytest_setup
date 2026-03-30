@@ -5,4 +5,8 @@ app = FastAPI()
 
 @app.get("/")
 def root():
-    return {"message": "Hello World"}
+    return {"message": "Hi"}
+
+@app.get("/contact")
+def contact():
+    return {"message":"Contact now"}
